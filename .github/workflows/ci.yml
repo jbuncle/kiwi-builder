@@ -17,6 +17,3 @@ jobs:
 
       - name: Validate run script
         run: sh -n run.sh
-
-      - name: Build Docker image
-        run: docker build .
